@@ -28,3 +28,8 @@ You can also SSH directly to the IP address listed in lxc-ls.
 ### Detaching from a container
 
     CTRL-A q
+
+### Container storage
+
+Containers are stored in `/var/lib/lxc`.  
+Inside of a particular container, the `config` file contains the configuration.
