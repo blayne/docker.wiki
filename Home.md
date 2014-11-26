@@ -4,7 +4,23 @@
 
 ### Create a container
 
-    lxc-create -t ubuntu -n newname
+    lxc-create -t <template> -n <name>
 
-**-t**: the template to use  
+**-t**: the template to use (eg. ubuntu)  
 **-n**: the name to give the lxc
+
+### Destroy a container
+
+    lxc-destroy -n <name>
+
+### Starting a container
+
+    lxc-start -n <name> -d
+
+**-d**: detach from the newly started container (and go back to the bash prompt)
+
+### Moving into a container
+
+    lxc-console -n <name>
+
+You can also SSH directly to the IP address listed in lxc-ls.
