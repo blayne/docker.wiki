@@ -1,8 +1,10 @@
-### Running a command
+### Checking what Docker containers are currently running
 
-    sudo docker <command>
+    sudo docker ps -a
 
-Eg. `sudo docker ps -a`
+### Launching a template and running a command
+
+    sudo docker run -i -t ubuntu /bin/bash
 
 ### Starting an image
 
@@ -35,3 +37,13 @@ Eg. `sudo docker logs bc897b1709d4`
 **A**: a file that has been added  
 **D**: a file that has been deleted  
 **C**: a file that has been changed
+
+### Pulling a Docker container image from the Docker repository
+
+    sudo docker pull <image name>
+
+**image name**: image to pull from the docker repository
+
+### Logging in to a Docker container
+
+     sudo docker run -i -t ubuntu /bin/bash
