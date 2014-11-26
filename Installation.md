@@ -4,23 +4,23 @@
 
 2. Update apt
 
-    sudo apt-get update
+    `sudo apt-get update`
 
 3. Install Docker.io
 
-    sudo apt-get install docker.io
+    `sudo apt-get install docker.io`
 
 4. Create a symlink from docker.io to docker
 
-    ln -sf /usr/bin/docker.io /usr/local/bin/docker
+    `ln -sf /usr/bin/docker.io /usr/local/bin/docker`
 
 5. ??
 
-    sudo sed -i '$acomplete -F _docker docker' /etc/bash_completion.d/docker.io
+    `sudo sed -i '$acomplete -F _docker docker' /etc/bash_completion.d/docker.io`
 
 6. Run docker
 
-    sudo docker run -i -t ubuntu /bin/bash
+    `sudo docker run -i -t ubuntu /bin/bash`
 
 **-i**: Interactive?  
 **-t**: template to use
