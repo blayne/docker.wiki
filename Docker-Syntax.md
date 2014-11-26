@@ -47,3 +47,20 @@ Eg. `sudo docker logs bc897b1709d4`
 ### Logging in to a Docker container
 
      sudo docker run -i -t ubuntu /bin/bash
+
+     sudo docker run --privileged -i -t ubuntu /bin/bash
+
+**--privileged**: run a container with sudo-level rights
+
+To session into the Docker console, you must use nsenter (http://blog.docker.com/tag/nsenter/).
+
+1. Get the Docker container ID for the container you want to log into.  
+2. Start the container.  
+3. Make sure that the container is running.  
+4. Find the pid of the container.
+
+    sudo docker inspect --format "{{ .State.Pid }}" <container id>
+
+5. Use nsenter to enter the container.
+
+    sudo nsenter --target <pid> --mount --uts --ipc --net --pid
