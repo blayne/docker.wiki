@@ -32,4 +32,6 @@ You can also SSH directly to the IP address listed in lxc-ls.
 ### Container storage
 
 Containers are stored in `/var/lib/lxc`.  
-Inside of a particular container, the `config` file contains the configuration.
+Inside of a particular container, the `config` file contains the configuration.  
+A non-standard `fstab` is also in the same directory.  
+In the same directory, `/rootfs` provides direct access to the container root filesystem.
