@@ -1,6 +1,6 @@
 1. Make sure that deb universe is in `/etc/apt/sources.lst`.
 
-    deb http://ca.archive.ubuntu.com/ubuntu/ trusty universe
+`deb http://ca.archive.ubuntu.com/ubuntu/ trusty universe`
 
 2. Update apt
 
