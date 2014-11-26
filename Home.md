@@ -24,3 +24,7 @@
     lxc-console -n <name>
 
 You can also SSH directly to the IP address listed in lxc-ls.
+
+### Detaching from a container
+
+    CTRL-A q
