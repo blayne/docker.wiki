@@ -16,4 +16,6 @@
 
 ### Committing a Docker image
 
+After changes have been made to a Docker image (as seen with the `sudo docker diff <container id>` command), the changes can be committed to create a new image.
+
     sudo docker commit -a="john smith" <container id> <image name>
