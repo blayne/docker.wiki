@@ -16,15 +16,19 @@
 
 ### Starting an image
 
-    sudo docker start <docker container>
+    sudo docker start <container id>
 
 Eg. `sudo docker start bc897b1709d4`
 
 ### Restarting an image
 
-    sudo docker restart <docker container>
+    sudo docker restart <container id>
 
 Eg. `sudo docker restart bc897b1709d4`
+
+### Stopping a container
+
+    sudo docker stop <container id>
 
 ### Copying files from an image to a host
 
@@ -85,3 +89,25 @@ To session into the Docker console, you must use nsenter (http://blog.docker.com
 ### Deleting Docker containers
 
     sudo docker rm <container id 1> <container id 2> ...
+
+### Running a container in the background
+
+Containers can be run in the background with the `-d` argument.
+
+    sudo docker run -d <image name> <command>
+
+Eg. `sudo docker run -d ubuntu:12.10 /bin/sh -c "while true; do echo hello world; date; sleep 1; done"
+
+### Bring a container to the foreground
+
+    sudo docker attach <container id>
+
+### Detach from a container
+
+    CTRL-c
+
+### Inspecting a container
+
+Shows various info about the container and how it was run.
+
+    sudo docker inspect <container id>
