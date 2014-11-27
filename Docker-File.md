@@ -25,6 +25,14 @@ CMD ['/bin/sh', '-e', '/usr/local/bin/run']
 
 ### Building a Docker image from a Docker file
 
-    sudo docker build -t <namespace>/<image name> <source>
+    sudo docker build -t <docker namespace>/<image name> <source>
 
 **<source>**: a Docker file on the local file system or on a web server
+
+After the image is created, you will be shown the container ID.
+
+### Running the created Docker image
+
+    sudo docker run -d -p :8000 <docker namespace>/<image name>
+
+**-p**: specifying the port to run on
