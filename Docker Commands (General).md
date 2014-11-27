@@ -62,9 +62,18 @@ Eg. `sudo docker logs bc897b1709d4`
 
 To session into the Docker console, you must use nsenter (http://blog.docker.com/tag/nsenter/).
 
-1. Get the Docker container ID for the container you want to log into.  
-2. Start the container.  
+1. Get the Docker container ID for the container you want to log into.
+
+    `sudo docker ps -a`
+
+2. Start the container.
+
+    `sudo docker start <docker container>`
+
 3. Make sure that the container is running.  
+
+    `sudo docker ps -a`
+
 4. Find the pid of the container.
 
     `sudo docker inspect --format "{{ .State.Pid }}" <container id>`
