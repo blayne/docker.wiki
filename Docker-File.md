@@ -17,6 +17,14 @@ RUN (cd /opt/apps/djdocker && git remote add origin https://github/kencochrane/d
 RUN /opt/ve/djdocker/bin/pip install -r /opt/apps/djdocker/requirements.txt
 RUN (cd /opt/apps/djdocker && /opt/ve/djdocker/bin/python manage.py sysodb --noinput)
 RUN (cd /opt/apps/djdocker && /opt/ve/djdocker/bin/python manage.py collectstatic --noinput)
-EXPOSE 9000
+EXPOSE 8000
 CMD ['/bin/sh', '-e', '/usr/local/bin/run']
 ```
+
+`CMD` can be used to run a script that contains other commands. This can be used to run multiple processes at the same time in a Docker container. Which is not otherwise supported.
+
+### Building a Docker image from a Docker file
+
+    sudo docker build -t <namespace>/<image name> <source>
+
+**<source>**: a Docker file on the local file system or on a web server
