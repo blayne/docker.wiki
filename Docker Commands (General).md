@@ -67,8 +67,8 @@ To session into the Docker console, you must use nsenter (http://blog.docker.com
 3. Make sure that the container is running.  
 4. Find the pid of the container.
 
-    sudo docker inspect --format "{{ .State.Pid }}" <container id>
+    `sudo docker inspect --format "{{ .State.Pid }}" <container id>`
 
 5. Use nsenter to enter the container.
 
-    sudo nsenter --target <pid> --mount --uts --ipc --net --pid
+    `sudo nsenter --target <pid> --mount --uts --ipc --net --pid`
