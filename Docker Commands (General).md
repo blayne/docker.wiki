@@ -1,3 +1,11 @@
+### Viewing the Docker version
+
+    sudo docker version
+
+### Viewing basic Docker info
+
+    sudo docker info
+
 ### Checking what Docker containers are currently running
 
     sudo docker ps -a
