@@ -19,3 +19,13 @@
 After changes have been made to a Docker image (as seen with the `sudo docker diff <container id>` command), the changes can be committed to create a new image.
 
     sudo docker commit -a="john smith" <container id> <image name>
+
+    sudo docker commit -m "new image" <container id> <docker namespace>/<image name>
+
+### Logging into the Docker index (https://index.docker.io)
+
+    docker login
+
+### Pushing a Docker image to the Docker index
+
+    docker push <docker namespace>/<image name>
