@@ -22,5 +22,5 @@
 
     `sudo docker run -i -t ubuntu /bin/bash`
 
-**-i**: Interactive?  
+**-i**: interactive
 **-t**: template to use
