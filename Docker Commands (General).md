@@ -81,3 +81,7 @@ To session into the Docker console, you must use nsenter (http://blog.docker.com
 5. Use nsenter to enter the container.
 
     `sudo nsenter --target <pid> --mount --uts --ipc --net --pid`
+
+### Deleting Docker containers
+
+    sudo docker rm <container id 1> <container id 2> ...
