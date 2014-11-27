@@ -1,5 +1,6 @@
 ### Example Docker file
 
+```
 FROM ubuntu:12.10
 MAINTAINER Ken Cochrane "kencochrane@gmail.com"
 RUN apt-get -qq update
@@ -18,3 +19,4 @@ RUN (cd /opt/apps/djdocker && /opt/ve/djdocker/bin/python manage.py sysodb --noi
 RUN (cd /opt/apps/djdocker && /opt/ve/djdocker/bin/python manage.py collectstatic --noinput)
 EXPOSE 9000
 CMD ['/bin/sh', '-e', '/usr/local/bin/run']
+```
