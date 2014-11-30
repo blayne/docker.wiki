@@ -29,3 +29,11 @@ After changes have been made to a Docker image (as seen with the `sudo docker di
 ### Pushing a Docker image to the Docker index
 
     docker push <docker namespace>/<image name>
+
+### Exporting a Docker image
+
+    docker save <image name> > <file name>.tar
+
+### Importing a Docker Image
+
+    docker load < <file name>.tar
