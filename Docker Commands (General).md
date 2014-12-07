@@ -92,6 +92,10 @@ To session into the Docker console, you must use nsenter (http://blog.docker.com
 
     sudo docker rm <container id 1> <container id 2> ...
 
+### Deleting many old Docker containers
+
+    docker ps -a | grep 'weeks ago' | awk '{print $1}' | xargs --no-run-if-empty docker rm
+
 ### Running a container in the background
 
 Containers can be run in the background with the `-d` argument.
