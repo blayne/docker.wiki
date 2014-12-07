@@ -1,7 +1,8 @@
 ### Example Docker file
 
+filename: Dockerfile
 ```
-FROM ubuntu:12.10
+FROM ubuntu:12.10  # Base image from which the new image will be built. This is the only required line.
 MAINTAINER Ken Cochrane "kencochrane@gmail.com"
 RUN apt-get -qq update
 RUN apt-get install -y python-dev python-setuptools supervisor git-core
@@ -24,6 +25,8 @@ CMD ['/bin/sh', '-e', '/usr/local/bin/run']
 `CMD` can be used to run a script that contains other commands. This can be used to run multiple processes at the same time in a Docker container. Which is not otherwise supported.
 
 ### Building a Docker image from a Docker file
+
+The namespace is optional for local files, but required if placing the image on the repo.
 
     sudo docker build -t <docker namespace>/<image name> <source>
 
