@@ -10,7 +10,7 @@
 
     `sudo apt-get install docker.io`
 
-4. Create a symlink from docker.io to docker
+4. ~~Create a symlink from docker.io to docker~~
 
     `ln -sf /usr/bin/docker.io /usr/local/bin/docker`
 
