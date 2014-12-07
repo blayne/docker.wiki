@@ -47,3 +47,5 @@ Use `sudo docker images` to see the new image.
     sudo docker run -d -p :8000 <docker namespace>/<image name>
 
 **-p**: specifying the port to run on. A port number on the lefthand side of the colon (eg. `8005:8000`) runs the container application on port 8005 on the host, but on port 8000 on the container image.
+
+**-d**: detach; run a container in the background
