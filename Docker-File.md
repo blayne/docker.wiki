@@ -32,7 +32,7 @@ The namespace is optional for local files, but required if placing the image on 
 
     sudo docker build -t <docker namespace>/<image name> <source>
 
-**<source>**: a Docker file on the local file system or on a web server
+**\<source\>**: a directory on the local file system where a `Dockerfile` exists
 
 After the image is created, you will be shown the container ID.
 
