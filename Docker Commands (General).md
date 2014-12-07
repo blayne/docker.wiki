@@ -117,3 +117,10 @@ Eg. `sudo docker run -d ubuntu:12.10 /bin/sh -c "while true; do echo hello world
 Shows various info about the container and how it was run.
 
     sudo docker inspect <container id>
+
+### Running a Docker container and exposing a port
+
+    # Use with the EXPOSE keyword in the Dockerfile
+    # Exposes the dynamic port chosen by Docker and maps it to
+    # the port that the server is running inside the container
+    docker run -d -P mywebservice
