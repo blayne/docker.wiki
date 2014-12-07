@@ -12,6 +12,9 @@ RUN easy_install pip
 RUN pip install virtualenv
 RUN pip install uwegi
 RUN virtualenv --no-site-packages /opt/ve/djdocker
+# This mounts the current Dockerfile directory as /opt/apps/djdocker in the container.
+# The directory being mounted must be in the path (ie. below in the directory structure)
+# of the Dockerfile on the host machine.
 ADD . /opt/apps/djdocker
 add .docker/supervisor.conf /opt/supervisor.conf
 ADD .docker/run.sh /usr/local/bin/run
