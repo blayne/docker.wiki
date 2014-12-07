@@ -2,8 +2,10 @@
 
 filename: Dockerfile
 ```
-FROM ubuntu:12.10  # Base image from which the new image will be built. This is the only required line.
+# Base image from which the new image will be built. This is the only required line.
+FROM ubuntu:12.10
 MAINTAINER Ken Cochrane "kencochrane@gmail.com"
+# This can be any shell command.
 RUN apt-get -qq update
 RUN apt-get install -y python-dev python-setuptools supervisor git-core
 RUN easy_install pip
@@ -33,6 +35,8 @@ The namespace is optional for local files, but required if placing the image on 
 **<source>**: a Docker file on the local file system or on a web server
 
 After the image is created, you will be shown the container ID.
+
+Use `sudo docker images` to see the new image.
 
 ### Running the created Docker image
 
