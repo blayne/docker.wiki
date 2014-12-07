@@ -23,6 +23,7 @@ RUN (cd /opt/apps/djdocker && git remote add origin https://github/kencochrane/d
 RUN /opt/ve/djdocker/bin/pip install -r /opt/apps/djdocker/requirements.txt
 RUN (cd /opt/apps/djdocker && /opt/ve/djdocker/bin/python manage.py sysodb --noinput)
 RUN (cd /opt/apps/djdocker && /opt/ve/djdocker/bin/python manage.py collectstatic --noinput)
+# Open port 8000
 EXPOSE 8000
 CMD ['/bin/sh', '-e', '/usr/local/bin/run']
 ```
