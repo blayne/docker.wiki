@@ -10,17 +10,19 @@
 
     sudo docker ps -a
 
-### Launching a template and running a command
+### Launching an image and running a command
 
-    sudo docker run -i -t ubuntu /bin/bash
+    sudo docker run -i -t <image name> <command>
 
-### Starting an image
+Eg. `sudo docker run -i -t ubuntu /bin/bash`
+
+### Starting a container
 
     sudo docker start <container id>
 
 Eg. `sudo docker start bc897b1709d4`
 
-### Restarting an image
+### Restarting a container
 
     sudo docker restart <container id>
 
