@@ -1,0 +1,26 @@
+### --net
+
+Example
+`sudo docker run --net=host -i -t <container_name>`
+
+`--net=bridge`: (default) Provides a 172.17.x.x address.
+`--net=host`: The container adopts the configuration of the host.
+`--net=container:<container_name>`: The networking configuration of this container works as part of the config of the other container.
+`--net=none`: No network configuration provided. The network can be manually configured.
+
+### --dns
+
+`-h <hostname> or --hostname=<hostname>`: Configures a hostname. Determines what `/etc/hostname` and `/etc/hosts` contain.  
+`--dns=<ip_address>`: Sets a DNS server.  
+`--dns-search=<domain>`: Sets a DNS search domain.
+
+### Port Forwarding
+
+`-P`: Maps all ports.  
+`-p`: Maps specific ports.
+
+Example
+```
+-p 0.0.0.0:8080:80
+-p 192.168.1.5:2222:22
+```
