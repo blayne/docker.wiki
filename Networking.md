@@ -30,3 +30,5 @@ Example
 Invoked when the Docker daemon is invoked. Must be configured in `/etc/default/docker`
 
 `--iptables=false|true`
+
+`false`: retricts Docker from making changes to the host's iptables
