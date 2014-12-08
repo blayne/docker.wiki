@@ -24,3 +24,9 @@ Example
 -p 0.0.0.0:8080:80
 -p 192.168.1.5:2222:22
 ```
+
+### Communication Between Containers
+
+Invoked when the Docker daemon is invoked. Must be configured in `/etc/default/docker`
+
+`--iptables=false|true`
