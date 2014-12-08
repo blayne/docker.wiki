@@ -32,3 +32,30 @@ Invoked when the Docker daemon is invoked. Must be configured in `/etc/default/d
 `--iptables=false|true`
 
 `false`: retricts Docker from making changes to the host's iptables
+
+### Creating a custom network bridge
+
+This will change the IP addresses assigned to containers.
+
+Stop Docker  
+`sudo service docker stop`
+
+Bring the Docker interface down  
+`sudo ip link set dev docker0 down`
+
+Delete the existing bridge  
+`sudo brctl delbr docker0`
+
+Create a new bridge  
+`sudo brctl addbr bridge0`
+
+Give the new bridge an IP address  
+`sudo ip addr add 192.168.6.1/24 dev bridge0`
+
+Bring the bridge up  
+`sudo ip link set dev bridge0 up`
+
+Add the bridge to the Docker config
+
+`/etc/default/docker`:
++ DOCKER_OPTS=" -b=bridge0"
