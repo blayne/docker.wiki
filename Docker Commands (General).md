@@ -10,11 +10,19 @@
 
     sudo docker ps -a
 
-### Launching an image and running a command
+### Launching an image
 
+    # By default, docker will run /bin/bash
+    sudo docker run -i -t <image name>
+
+    # To run a custom command, cat it
     sudo docker run -i -t <image name> <command>
 
 Eg. `sudo docker run -i -t ubuntu /bin/bash`
+
+    # When the EXPOSE command is present in the Dockerfile,
+    # -p can be used to expose a port on the host machine
+    sudo docker run -i -t -d -p 8080:80 test1
 
 ### Starting a container
 
