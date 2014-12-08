@@ -37,30 +37,30 @@ Invoked when the Docker daemon is invoked. Must be configured in `/etc/default/d
 
 This will change the IP addresses assigned to containers.
 
-1. Stop Docker  
+1) Stop Docker  
 `sudo service docker stop`
 
-2. Bring the Docker interface down  
+2) Bring the Docker interface down  
 `sudo ip link set dev docker0 down`
 
-3. Delete the existing bridge  
+3) Delete the existing bridge  
 `sudo brctl delbr docker0`
 
-4. Create a new bridge  
+4) Create a new bridge  
 `sudo brctl addbr bridge0`
 
-5. Give the new bridge an IP address  
+5) Give the new bridge an IP address  
 `sudo ip addr add 192.168.6.1/24 dev bridge0`
 
-6. Bring the bridge up  
+6) Bring the bridge up  
 `sudo ip link set dev bridge0 up`
 
-7. Add the bridge to the Docker config
+7) Add the bridge to the Docker config
 
 `/etc/default/docker`:
 + DOCKER_OPTS=" -b=bridge0"
 
-#8. Start Docker  
+8) Start Docker  
 `sudo service docker start`
 
 Now, containers will have IPs in the 192.168.6.1/24 space.
