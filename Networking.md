@@ -60,7 +60,7 @@ This will change the IP addresses assigned to containers.
 `/etc/default/docker`:
 + DOCKER_OPTS=" -b=bridge0"
 
-\8. Start Docker  
+#8. Start Docker  
 `sudo service docker start`
 
 Now, containers will have IPs in the 192.168.6.1/24 space.
