@@ -3,9 +3,9 @@
 Example
 `sudo docker run --net=host -i -t <container_name>`
 
-`--net=bridge`: (default) Provides a 172.17.x.x address.
-`--net=host`: The container adopts the configuration of the host.
-`--net=container:<container_name>`: The networking configuration of this container works as part of the config of the other container.
+`--net=bridge`: (default) Provides a 172.17.x.x address.  
+`--net=host`: The container adopts the configuration of the host.  
+`--net=container:<container_name>`: The networking configuration of this container works as part of the config of the other container.  
 `--net=none`: No network configuration provided. The network can be manually configured.
 
 ### --dns
