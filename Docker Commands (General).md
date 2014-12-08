@@ -8,7 +8,7 @@
 
 ### Viewing the history of an image
 
-  sudo docker history <image_name>
+    sudo docker history <image_name>
 
 ### Checking what Docker containers are currently running
 
