@@ -112,6 +112,8 @@ Eg. `sudo docker run -d ubuntu:12.10 /bin/sh -c "while true; do echo hello world
 
     CTRL-c
 
+    CTRL-p CTRL-q
+
 ### Inspecting a container
 
 Shows various info about the container and how it was run.
