@@ -6,6 +6,10 @@
 
     sudo docker info
 
+### Viewing the history of an image
+
+  sudo docker history <image_name>
+
 ### Checking what Docker containers are currently running
 
     sudo docker ps -a
