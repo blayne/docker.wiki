@@ -148,3 +148,11 @@ $ sudo docker port c014426870a8 80
 0.0.0.0:8080
 $
 ```
+
+### Pausing a container
+
+    sudo docker pause <container_name>
+
+### Unpausing a container
+
+    sudo docker unpause <container_name>
