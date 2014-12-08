@@ -128,9 +128,19 @@ Shows various info about the container and how it was run.
 
     sudo docker inspect <container id>
 
-### Running a Docker container and exposing a port
+### Running a Docker container and exposing (publishing) a port
 
     # Use with the EXPOSE keyword in the Dockerfile
     # Exposes the dynamic port chosen by Docker and maps it to
     # the port that the server is running inside the container
     docker run -d -P mywebservice
+
+### Querying a container to find out which ports are published
+
+```
+$ sudo docker port c014426870a8 22
+2014/12/08 19:21:04 Error: No public port '22/tcp' published for c014426870a8
+$ sudo docker port c014426870a8 80
+0.0.0.0:8080
+$
+```
