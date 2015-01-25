@@ -1,3 +1,5 @@
+## Ubuntu
+
 1. Make sure that deb universe is in `/etc/apt/sources.lst`.
 
     `deb http://ca.archive.ubuntu.com/ubuntu/ trusty universe`
@@ -24,3 +26,7 @@
 
 **-i**: interactive
 **-t**: template to use
+
+## OSX
+
+https://docs.docker.com/installation/mac/#installation
