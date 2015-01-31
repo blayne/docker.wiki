@@ -120,9 +120,15 @@ Eg. `sudo docker run -d ubuntu:12.10 /bin/sh -c "while true; do echo hello world
 
     sudo docker attach <container id>
 
+### Attach to a container
+
+    sudo docker exec -i -t <container id> /bin/bash
+
 ### Detach from a container
 
     CTRL-c
+
+    CTRL-d
 
     CTRL-p CTRL-q
 
