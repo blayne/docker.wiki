@@ -19,7 +19,11 @@
 
 **-d**: detach from the newly started container (and go back to the bash prompt)
 
-### Moving into a container
+### Attaching to a container
+
+    sudo lxc-attach <name>
+
+### Moving into a container via console
 
     lxc-console -n <name>
 
