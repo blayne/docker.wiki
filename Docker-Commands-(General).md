@@ -126,11 +126,11 @@ Eg. `sudo docker run -d ubuntu:12.10 /bin/sh -c "while true; do echo hello world
 
 ### Detach from a container
 
-    CTRL-c
+    CTRL-c # does not appear to work
 
-    CTRL-d
+    CTRL-d # stops the running container
 
-    CTRL-p CTRL-q
+    CTRL-p CTRL-q # does not stop the running container
 
 ### Inspecting a container
 
