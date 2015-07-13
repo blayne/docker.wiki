@@ -26,6 +26,10 @@ After changes have been made to a Docker image (as seen with the `sudo docker di
 
     docker login
 
+### Tagging a Docker image prior to pushing it to a repository
+
+    docker tag <tag> <docker namespace>/<image name>
+
 ### Pushing a Docker image to the Docker index
 
     docker push <docker namespace>/<image name>
