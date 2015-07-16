@@ -12,7 +12,7 @@
 
 ### Checking what Docker containers are currently running
 
-    `sudo docker ps -a`
+    sudo docker ps -a
 
 ### Launching an image
 
@@ -44,6 +44,9 @@ Eg. `sudo docker restart bc897b1709d4`
 
     sudo docker stop <container id>
 
+### Stopping all containers
+
+    sudo docker stop $(docker ps -q)
 ### Copying files from an image to a host
 
     sudo docker cp <docker instance>:<source file in the docker container> <destination on host>
@@ -102,13 +105,13 @@ To session into the Docker console, you must use nsenter (http://blog.docker.com
 
 ### Removing Docker containers
 
-    `sudo docker rm <container id 1> <container id 2> ...`
+    sudo docker rm <container id 1> <container id 2> ...
 
 Use `-f` to stop and remove.
 
 ### Removing many old Docker containers
 
-    `docker ps -a | grep 'weeks ago' | awk '{print $1}' | xargs --no-run-if-empty docker rm`
+    docker ps -a | grep 'weeks ago' | awk '{print $1}' | xargs --no-run-if-empty docker rm
 
 ### Running a container in the background
 
