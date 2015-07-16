@@ -12,7 +12,7 @@
 
 ### Checking what Docker containers are currently running
 
-    sudo docker ps -a
+    `sudo docker ps -a`
 
 ### Launching an image
 
@@ -114,9 +114,9 @@ Use `-f` to stop and remove.
 
 Containers can be run in the background with the `-d` argument.
 
-    sudo docker run -d <image name> <command>
+    `sudo docker run -d <image name> <command>`
 
-Eg. `sudo docker run -d ubuntu:12.10 /bin/sh -c "while true; do echo hello world; date; sleep 1; done"
+Eg. `sudo docker run -d ubuntu:12.10 /bin/sh -c "while true; do echo hello world; date; sleep 1; done"`
 
 ### Bring a container to the foreground
 
