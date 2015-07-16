@@ -100,13 +100,15 @@ To session into the Docker console, you must use nsenter (http://blog.docker.com
 
     `sudo nsenter --target <pid> --mount --uts --ipc --net --pid`
 
-### Deleting Docker containers
+### Removing Docker containers
 
-    sudo docker rm <container id 1> <container id 2> ...
+    `sudo docker rm <container id 1> <container id 2> ...`
 
-### Deleting many old Docker containers
+Use `-f` to stop and remove.
 
-    docker ps -a | grep 'weeks ago' | awk '{print $1}' | xargs --no-run-if-empty docker rm
+### Removing many old Docker containers
+
+    `docker ps -a | grep 'weeks ago' | awk '{print $1}' | xargs --no-run-if-empty docker rm`
 
 ### Running a container in the background
 
