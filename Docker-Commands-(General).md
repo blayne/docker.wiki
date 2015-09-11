@@ -113,6 +113,10 @@ Use `-f` to stop and remove.
 
     docker ps -a | grep 'weeks ago' | awk '{print $1}' | xargs --no-run-if-empty docker rm
 
+### Removing all Docker containers
+
+    docker ps -a | awk '{print $1}' | xargs --no-run-if-empty docker rm
+
 ### Running a container in the background
 
 Containers can be run in the background with the `-d` argument.
