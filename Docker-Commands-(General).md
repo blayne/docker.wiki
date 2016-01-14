@@ -16,7 +16,7 @@
 
 ### Launching an image
 
-    # By default, docker will run /bin/bash
+    # Running an image in interactive mode. By default, docker will run `/bin/bash`.
     sudo docker run -i -t <image name>
 
     # To run a custom command, cat it
@@ -132,7 +132,7 @@ Eg. `sudo docker run -d ubuntu:12.10 /bin/sh -c "while true; do echo hello world
 
     sudo docker attach <container id>
 
-### Attach to a container
+### Exec'ing a container in interactive mode
 
     sudo docker exec -i -t <container id> /bin/bash
 
