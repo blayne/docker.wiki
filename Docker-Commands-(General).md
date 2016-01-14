@@ -28,6 +28,8 @@ Eg. `sudo docker run -i -t ubuntu /bin/bash`
     # -p can be used to expose a port on the host machine
     sudo docker run -i -t -d -p 8080:80 test1
 
+## Containers
+
 ### Starting a container
 
     sudo docker start <container id>
@@ -47,6 +49,7 @@ Eg. `sudo docker restart bc897b1709d4`
 ### Stopping all containers
 
     sudo docker stop $(docker ps -q)
+
 ### Copying files from an image to a host
 
     sudo docker cp <docker instance>:<source file in the docker container> <destination on host>
